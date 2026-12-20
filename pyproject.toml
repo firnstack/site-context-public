@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sitecontext"
+version = "0.2.0"
+description = "Amtliche Geobasisdaten als versionierte, gehashte Kontextartefakte (NRW: LoD2, DGM1, ALKIS, Bodenrichtwerte)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.scripts]
+site-kontext = "sitecontext.kontext:main"
+site-holen = "sitecontext.holen:main"
+site-bodenrichtwert = "sitecontext.bodenrichtwert:main"
+site-adresse = "sitecontext.adresse:main"
+
+[tool.setuptools]
+packages = ["sitecontext"]
